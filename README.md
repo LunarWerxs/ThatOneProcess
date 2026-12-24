@@ -8,7 +8,7 @@ See what is running on your Windows PC, what started it, and what is slowing it 
 
 [What it does](#what-it-does) · [Command line and AI tools](docs/COMMAND_LINE_AND_MCP.md) · [Changelog](CHANGELOG.md) · [Discord](https://discord.gg/PsWpeNUzhk)
 
-<img src="assets/screenshots/processes.png" alt="ThatOneProcess showing the Windows process tree with CPU, memory and GPU use" width="100%">
+<img src="assets/screenshots/windows.webp" alt="Three ThatOneProcess windows of different heights: a dark one with the details of python.exe, a narrow light one showing programs as trees, and one with charts above the list" width="100%">
 
 ## What it does
 
@@ -22,7 +22,17 @@ See what is running on your Windows PC, what started it, and what is slowing it 
 - **Can take over from Task Manager**, `Ctrl+Shift+Esc` included, and hand it back.
 - **Works with AI assistants and scripts** through a built-in MCP server, a local web API and the `t1p` command.
 
-<img src="assets/screenshots/who-started-it.png" alt="A card for RuntimeBroker.exe: its CPU and memory use, and that it is part of Windows" width="391">
+### What is slowing the PC down, and what started it
+
+<img src="assets/screenshots/answers.webp" alt="Charts for the whole PC with the programs using the most, node.exe under the program that started it, and CPU and memory charts for python.exe" width="100%">
+
+### What happened earlier
+
+<img src="assets/screenshots/history.webp" alt="History page with CPU, memory and disk use over the last hour" width="620">
+
+### What is locking a file
+
+<img src="assets/screenshots/locked-file.webp" alt="Node.js and Python listed as the programs that have orders.db open" width="600">
 
 ## Questions
 
