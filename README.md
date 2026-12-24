@@ -1,4 +1,4 @@
-<a href="https://lunarwerx.com"><img src="assets/readme.webp" alt="ThatOneProcess: find that one process" width="100%"></a>
+<a href="https://thatoneprocess.com"><img src="assets/readme.webp" alt="ThatOneProcess: find that one process" width="100%"></a>
 
 # ThatOneProcess
 
@@ -72,6 +72,6 @@ This repository holds the documentation, and later the releases. The source code
 
 <div align="center">
 
-Made by [LunarWerx Studios](https://lunarwerx.com) &middot; [ThatOneFile](https://github.com/LunarWerxs/ThatOneFile) &middot; [SageThumbs 2K](https://sagethumbs.lunarwerx.com) &middot; [QuickDictate](https://quickdictate.lunarwerx.com)
+[thatoneprocess.com](https://thatoneprocess.com) &middot; Made by [LunarWerx Studios](https://lunarwerx.com) &middot; [ThatOneFile](https://github.com/LunarWerxs/ThatOneFile) &middot; [SageThumbs 2K](https://sagethumbs.lunarwerx.com) &middot; [QuickDictate](https://quickdictate.lunarwerx.com)
 
 </div>
