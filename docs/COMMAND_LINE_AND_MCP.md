@@ -27,6 +27,16 @@ Once connected, you can ask things like "what is slowing my PC down?", "what is 
 
 Some tools change things, such as stopping a process. Your assistant is told to ask you first.
 
+### When ThatOneProcess runs as administrator
+
+Then assistants, scripts and `t1p` can still look at everything, but only programs that run as administrator too may change something. From an administrator terminal, `t1p cleanup --apply` just works. For an assistant there, use the program itself, which takes care of it:
+
+```powershell
+claude mcp add thatoneprocess -- "C:\path\to\ThatOneProcess.exe" --mcp
+```
+
+Your own scripts send the header `X-T1P-Key` with the text of the file `action-key`, in the data folder that `http://127.0.0.1:17421/settings` names. Only administrators can read that file, and it changes at every start.
+
 ## Scripts (HTTP)
 
 The full description of the API is at `http://127.0.0.1:17421/openapi.json`.
