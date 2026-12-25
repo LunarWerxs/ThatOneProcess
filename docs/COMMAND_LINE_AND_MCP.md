@@ -29,7 +29,7 @@ Some tools change things, such as stopping a process. Your assistant is told to 
 
 ### When ThatOneProcess runs as administrator
 
-Then assistants, scripts and `t1p` can still look at everything, but only programs that run as administrator too may change something. From an administrator terminal, `t1p cleanup --apply` just works. For an assistant there, use the program itself, which takes care of it:
+It never does so by itself, and it ends when you close its window. While it does, assistants, scripts and `t1p` can still look at everything, but only programs that run as administrator too may change something. From an administrator terminal, `t1p cleanup --apply` just works. For an assistant there, use the program itself, which takes care of it:
 
 ```powershell
 claude mcp add thatoneprocess -- "C:\path\to\ThatOneProcess.exe" --mcp
