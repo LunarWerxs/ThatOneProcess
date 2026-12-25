@@ -38,17 +38,17 @@ One file, nothing to install. Free at home; [$5 a month or $50 a year](https://t
 
 ### Light when you leave it running
 
-Sitting in the tray with about 450 programs running, average of three runs on 24 December 2026:
+With about 450 programs running, average of three runs on 24 December 2026:
 
-| | Memory | Processor time in an hour |
-|---|---|---|
-| **ThatOneProcess** | 15 MB | 6 s |
-| Process Lasso | 22 MB | 1.6 min |
-| System Informer | 42 MB | 50 s |
-| Process Explorer | 54 MB | 2.4 min |
-| Task Manager (minimized) | 72 MB | 7.6 min |
+| | In the tray | Behind other windows | While you use it |
+| --- | --- | --- | --- |
+| **ThatOneProcess** | 15 MB | 18 MB | 103 MB |
+| Process Lasso | 22 MB | | |
+| System Informer | 41 MB | 42 MB | 43 MB |
+| Process Explorer | 54 MB | 55 MB | 54 MB |
+| Task Manager | 71 MB (minimized) | 71 MB | 72 MB |
 
-With its window open it uses about 157 MB, because Microsoft Edge draws the window. Closing the window frees that again. [How it was measured](https://thatoneprocess.com/#compare)
+In an hour in the tray it takes 9 seconds of processor time, where Process Explorer takes 2.5 minutes. Microsoft Edge draws the window, and is let go about 15 seconds after it is out of sight. [How it was measured](https://thatoneprocess.com/#compare)
 
 ## Questions
 
@@ -76,7 +76,7 @@ Windows 10 and 11, with [a separate download for Arm](https://github.com/LunarWe
 <details>
 <summary><b>Windows says it does not know this program. Now what?</b></summary>
 
-That happens with new programs. Choose **More info**, then **Run anyway**.
+That happens with new programs, also when they are signed as this one is (by LUNARWERX LLC). Choose **More info**, then **Run anyway**.
 
 </details>
 

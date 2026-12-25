@@ -2,6 +2,14 @@
 
 What changes in ThatOneProcess, newest first.
 
+## 0.2.0, 24 December 2026
+
+- Minimized or behind other windows, it now uses 18 MB instead of 157, and comes back just as you left it.
+- While you use the window it takes a third less memory, and less processor time.
+- Updates itself: once a day it looks for a new version, checks that it is really ours, and starts it while the window is closed. Switch it off or check now in Settings.
+- The programs are signed by LUNARWERX LLC.
+- "Show in ThatOneFile" finds the ThatOneFile that is running.
+
 ## 0.1.0, 24 December 2026
 
 The first version.
