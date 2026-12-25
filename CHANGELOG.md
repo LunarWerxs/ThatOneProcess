@@ -2,6 +2,21 @@
 
 What changes in ThatOneProcess, newest first.
 
+## 0.3.0, 25 December 2026
+
+- Blue screen dumps are read correctly, a hardware error names the right part, and "before the crash" shows the minutes before the PC went down.
+- The history no longer loses programs that ran for a short time, or when programs ended.
+- "Close forgotten searches: off" stays off after a restart.
+- When ThatOneProcess runs as administrator, other programs and websites can look but not change anything. Its own window works as before.
+- Cleaning up never closes a running AI chat or an editor along with what it was started in.
+- Which program uses a folder, not just a file, is found too.
+- Windows' own programs are no longer called unsigned, nor ordinary small tools suspicious.
+- Kill and Restart say what really happened, and how many processes will close along.
+- An update that does not start is undone by itself. Opening a newer download replaces the older one that is running.
+- If the program cannot start, it says why.
+- Everything works with the keyboard and is described to screen readers, and small text is easier to read in every theme.
+- AI assistants: `--mcp` uses the open window's data instead of recording a second time, and long lists are shorter.
+
 ## 0.2.0, 24 December 2026
 
 - Minimized or behind other windows, it now uses 18 MB instead of 157, and comes back just as you left it.
