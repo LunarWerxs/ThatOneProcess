@@ -2,6 +2,14 @@
 
 What changes in ThatOneProcess, newest first.
 
+## 0.3.1, 25 December 2026
+
+- Administrator rights are never permanent: they end when you close the window, and ThatOneProcess goes on in the tray with normal rights. File > Return to Normal Rights does it right away.
+- The title bar says when it runs as administrator.
+- Programs, files and links you open from an administrator window get normal rights, unless you tick "as administrator". Restart gives a program back the rights it had.
+- Opened in place of Task Manager, it starts with normal rights.
+- The window also opens when somebody else's administrator login was used to start it.
+
 ## 0.3.0, 25 December 2026
 
 - Blue screen dumps are read correctly, a hardware error names the right part, and "before the crash" shows the minutes before the PC went down.
