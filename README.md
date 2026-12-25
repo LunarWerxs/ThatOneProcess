@@ -4,7 +4,9 @@
 
 See what is running on your Windows PC, what started it, and what is slowing it down. A native process explorer and task manager, written in Rust.
 
-**In development. There is no download yet.** To hear about the first release, choose **Watch › Custom › Releases** at the top of this page.
+**[Download for Windows](https://github.com/LunarWerxs/ThatOneProcess/releases/latest/download/ThatOneProcess.exe)** · [Try it in your browser](https://thatoneprocess.com/#try)
+
+One file, nothing to install. Free at home; [$5 a month or $50 a year](https://thatoneprocess.com/#pricing) for each PC at work. To hear about new versions, choose **Watch › Custom › Releases** at the top of this page.
 
 [What it does](#what-it-does) · [Command line and AI tools](docs/COMMAND_LINE_AND_MCP.md) · [Changelog](CHANGELOG.md) · [Discord](https://discord.gg/PsWpeNUzhk)
 
@@ -34,6 +36,20 @@ See what is running on your Windows PC, what started it, and what is slowing it 
 
 <img src="assets/screenshots/locked-file.webp" alt="Node.js and Python listed as the programs that have orders.db open" width="600">
 
+### Light when you leave it running
+
+Sitting in the tray with about 450 programs running, average of three runs on 24 December 2026:
+
+| | Memory | Processor time in an hour |
+|---|---|---|
+| **ThatOneProcess** | 15 MB | 6 s |
+| Process Lasso | 22 MB | 1.6 min |
+| System Informer | 42 MB | 50 s |
+| Process Explorer | 54 MB | 2.4 min |
+| Task Manager (minimized) | 72 MB | 7.6 min |
+
+With its window open it uses about 157 MB, because Microsoft Edge draws the window. Closing the window frees that again. [How it was measured](https://thatoneprocess.com/#compare)
+
 ## Questions
 
 <details>
@@ -53,14 +69,28 @@ Yes. It has the same kind of tree and colours, with threads, handles, loaded DLL
 <details>
 <summary><b>Which systems will it run on?</b></summary>
 
-Windows.
+Windows 10 and 11, with [a separate download for Arm](https://github.com/LunarWerxs/ThatOneProcess/releases/latest/download/ThatOneProcess-arm64.exe).
 
 </details>
 
 <details>
-<summary><b>When can I get it, and what will it cost?</b></summary>
+<summary><b>Windows says it does not know this program. Now what?</b></summary>
 
-Neither is decided yet. The first release will come with its price and licence terms.
+That happens with new programs. Choose **More info**, then **Run anyway**.
+
+</details>
+
+<details>
+<summary><b>How do I pay for it at work?</b></summary>
+
+In the program, open **Help › License** and choose **Buy**. The license turns on by itself after you pay with Stripe. You can also buy at [thatoneprocess.com](https://thatoneprocess.com/#pricing): the key comes by email, and you paste it in the same place. A plan renews until you cancel it.
+
+</details>
+
+<details>
+<summary><b>Where are my settings and history?</b></summary>
+
+In `%LOCALAPPDATA%\ThatOneProcess`. To keep everything next to the program instead, make a folder called `data` beside it.
 
 </details>
 
@@ -68,7 +98,7 @@ Neither is decided yet. The first release will come with its price and licence t
 
 Tell us what you want from it on the [Issues tab](https://github.com/LunarWerxs/ThatOneProcess/issues), or on [Discord](https://discord.gg/PsWpeNUzhk).
 
-This repository holds the documentation, and later the releases. The source code is not here. © 2026 LunarWerx LLC. All rights reserved.
+This repository holds the documentation and the releases. The source code is not here. © 2026 LunarWerx LLC. All rights reserved. [Terms of use](https://thatoneprocess.com/terms/)
 
 <div align="center">
 

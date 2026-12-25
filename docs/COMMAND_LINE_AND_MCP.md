@@ -1,6 +1,6 @@
 # ThatOneProcess from the command line and AI tools
 
-ThatOneProcess answers on `http://127.0.0.1:17421`, on your own computer only. The command line, scripts and AI assistants all use the same live data. It is still in development, so names can change before the first release.
+ThatOneProcess answers on `http://127.0.0.1:17421`, on your own computer only. The command line, scripts and AI assistants all use the same live data.
 
 ## Command line
 
