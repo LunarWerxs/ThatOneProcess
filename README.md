@@ -6,7 +6,7 @@ See what is running on your Windows PC, what started it, and what is slowing it 
 
 **[Download for Windows](https://github.com/LunarWerxs/ThatOneProcess/releases/latest/download/ThatOneProcess.exe)** · [Try it in your browser](https://thatoneprocess.com/#try)
 
-One file, nothing to install. Free at home; [$5 a month or $50 a year](https://thatoneprocess.com/#pricing) for each PC at work. To hear about new versions, choose **Watch › Custom › Releases** at the top of this page.
+One file, nothing to install. Free at home (it asks once for a free account after 30 days); [$5 a month or $50 a year](https://thatoneprocess.com/#pricing) for each PC at work. To hear about new versions, choose **Watch › Custom › Releases** at the top of this page.
 
 [What it does](#what-it-does) · [Command line and AI tools](docs/COMMAND_LINE_AND_MCP.md) · [Changelog](CHANGELOG.md) · [Discord](https://discord.gg/PsWpeNUzhk)
 
@@ -21,6 +21,7 @@ One file, nothing to install. Free at home; [$5 a month or $50 a year](https://t
 - **Shows who is connected.** Each network connection, with the program behind it.
 - **Explains crashes.** It reads blue screen dumps and Windows' own error reports, and says what probably caused them.
 - **Warns you** when a program keeps the PC busy or a drive is almost full.
+- **Finds what runs too slow:** a USB 3 drive in a slow port, a screen below its best rate, a slow network cable, a missing driver, or a drive that keeps dropping out.
 - **Can take over from Task Manager**, `Ctrl+Shift+Esc` included, and hand it back.
 - **Works with AI assistants and scripts** through a built-in MCP server, a local web API and the `t1p` command.
 

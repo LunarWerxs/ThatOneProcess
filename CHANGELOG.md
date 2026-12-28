@@ -2,6 +2,14 @@
 
 What changes in ThatOneProcess, newest first.
 
+## 0.3.3, 27 December 2026
+
+- Health finds what runs slower than it can: a USB 3 device in a USB 2 port, a screen below the best rate it offers, a wired network at 100 Mbps, memory or PCIe lanes below what they are made for, and devices without a working driver. Each finding says what limits it and what to try.
+- It notices a drive that drops out and comes back, twice in a day.
+- It updates itself in Program Files too, after you allowed it once.
+- After 30 days the window asks once for a free account. One account is enough for all our desktop programs, and it goes on working without the internet. A license for work needs none.
+- The icon is green, so it stands apart from our other programs.
+
 ## 0.3.1, 25 December 2026
 
 - Administrator rights are never permanent: they end when you close the window, and ThatOneProcess goes on in the tray with normal rights. File > Return to Normal Rights does it right away.
