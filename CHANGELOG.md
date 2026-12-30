@@ -2,6 +2,19 @@
 
 What changes in ThatOneProcess, newest first.
 
+## 0.4.0, 30 December 2026
+
+- Help, I'm in danger: right-click the tray icon, or press Ctrl+Alt+Shift+H. It pauses or slows down what chokes the PC, even when little else reacts, and shows what it did. Nothing is closed, and one press puts everything back.
+- When the PC is overloaded for a while, ThatOneProcess can step in by itself: only tell you, slow down (the default), pause, or as the last way out end. Windows itself, security software and the program you are using are left alone. Settings > Alerts > When this PC is overloaded.
+- Notifications have buttons: Slow down, Pause, End and Watch it, and after that the way back.
+- Programs can be marked to be always left alone or always slowed down.
+- What it did is in History, what it holds back is in Health. The command line and AI assistants can do the same.
+- Recording can go on while the app is closed, and before anyone signs in: Settings > History > Record in the background. It is off until you turn it on, Windows asks you once, and turning it off removes it completely and keeps the history. Only your account and administrators can read what it writes. Of other accounts' programs it keeps the names, not the commands.
+- The history takes about a third less room and has a size limit besides its days, 500 MB unless you choose another. The oldest goes first, and the room is given back to the drive.
+- The first start of this version changes the layout of the history. The file from before stays beside it for 14 days, unless the drive is nearly full. To go back to an older version, close ThatOneProcess, delete the files whose names start with `thatoneproc.db`, and give `thatoneproc.older-….db` the name `thatoneproc.db`.
+- The history is also tidied on PCs that are never on for a full hour, and the file beside it no longer stays large.
+- Deeper crash & performance diagnostics: improved minidump and kernel dump parsing, live memory leak tracking, batched ETW tracing, snapshot dumps, PDB symbol caching, and faster thread/handle inspection.
+
 ## 0.3.3, 27 December 2026
 
 - Health finds what runs slower than it can: a USB 3 device in a USB 2 port, a screen below the best rate it offers, a wired network at 100 Mbps, memory or PCIe lanes below what they are made for, and devices without a working driver. Each finding says what limits it and what to try.

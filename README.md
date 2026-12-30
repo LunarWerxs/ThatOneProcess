@@ -17,6 +17,8 @@ One file, nothing to install. Free at home (it asks once for a free account afte
 - **Shows what started what.** Every process in a tree, with CPU, memory, GPU, disk and network use.
 - **Names who is to blame.** Point at a process to see the app behind it, even if the program that started it has already closed.
 - **Remembers.** It records what used the most, so you can look up what slowed the PC down an hour ago.
+- **Steps in.** When programs choke the PC, it slows them down or pauses them, and puts them back when you say so. In the tray menu: Help, I'm in danger.
+- **Goes on without its window.** Turn on Record in the background, and a small Windows service keeps the history while the app is closed.
 - **Finds what locks a file.** Ask about a file or folder and get the programs holding it open.
 - **Shows who is connected.** Each network connection, with the program behind it.
 - **Explains crashes.** It reads blue screen dumps and Windows' own error reports, and says what probably caused them.
