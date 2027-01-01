@@ -2,6 +2,12 @@
 
 What changes in ThatOneProcess, newest first.
 
+## 0.4.1, 1 January 2027
+
+- Buying a plan and typing in a license key work again. Please update: older versions can no longer buy.
+- The temperature, fan speed and memory clock of the graphics card show on more PCs.
+- Network use no longer counts traffic that stays inside your own PC.
+
 ## 0.4.0, 30 December 2026
 
 - Help, I'm in danger: right-click the tray icon, or press Ctrl+Alt+Shift+H. It pauses or slows down what chokes the PC, even when little else reacts, and shows what it did. Nothing is closed, and one press puts everything back.
