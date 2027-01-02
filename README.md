@@ -2,6 +2,8 @@
 
 # ThatOneProcess
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-lunarwerxs-thatoneprocess-6f114545/badge.svg)](https://www.tensorblock.co/mcp/servers/github-lunarwerxs-thatoneprocess-6f114545)
+
 See what is running on your Windows PC, what started it, and what is slowing it down. A native process explorer and task manager, written in Rust.
 
 **[Download for Windows](https://github.com/LunarWerxs/ThatOneProcess/releases/latest/download/ThatOneProcess.exe)** · [Try it in your browser](https://thatoneprocess.com/#try)
